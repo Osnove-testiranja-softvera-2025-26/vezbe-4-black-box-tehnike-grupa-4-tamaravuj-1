@@ -1,0 +1,10 @@
+validne klase
+prva
+opseg [0,1500] -> unosimo 750 (polovinu) ocekujemo da placamo 195 za postarinu
+druga
+opseg [1500,5000] -> unosimo 3250 (polovinu) ocekujemo da placamo 295 za postarinu
+treca
+opseg [5000+) -> unosimo 5000+ (na primer 6000) ocekujemo da ne placamo postarinu
+
+nevalidne klase ekvavilencije
+sve vrednosti manje od 1
